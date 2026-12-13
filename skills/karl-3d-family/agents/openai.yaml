@@ -1,0 +1,4 @@
+interface:
+  display_name: "卡尔说 · 3D 亲子短片"
+  short_description: "用中文拆解亲子动画，编排分镜与音效，用本地素材制作可交互预览"
+  default_prompt: "用 $karl-3d-family 做一支 8 秒的亲子动画，先给我看分镜和声音设计。"

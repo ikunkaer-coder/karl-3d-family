@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="3D 亲子短片 · 卡尔说">
+<defs>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#191d29" opacity=".2"/></pattern>
+<g id="star" stroke="#161b28" stroke-width="5" stroke-linejoin="round"><path d="M0-38 Q3-5 34 0 Q4 3 0 38 Q-3 4-34 0 Q-4-3 0-38Z" fill="#ffdb44"/></g>
+<g id="reel" stroke="#151b29" stroke-width="7"><circle r="45" fill="#fcf8e8"/><path d="M-22 0h44M0-22v44" stroke-width="17" stroke-linecap="round" stroke-dasharray="1 41"/><circle r="6" fill="#ffca28"/></g>
+</defs>
+<rect width="1200" height="350" rx="23" fill="#fff7e4"/>
+<path d="M805 0H1177Q1200 0 1200 23V327Q1200 350 1177 350H716Z" fill="#ffce35"/>
+<path d="M788 0H1180V350H675Z" fill="url(#dots)"/>
+<path d="M740 350l83-350" stroke="#161b28" stroke-width="7"/>
+<g font-family="Arial,Microsoft YaHei,PingFang SC,sans-serif" font-weight="900" fill="#161b28">
+<rect x="60" y="44" width="304" height="43" rx="21" fill="#161b28"/>
+<text x="82" y="73" font-size="21" fill="#fff9ec" letter-spacing="2">KARL  /  SKILL  001</text>
+<path d="M57 218l540-15" stroke="#ffcf32" stroke-width="32"/>
+<text x="54" y="220" font-size="94" stroke="#161b28" stroke-width="3">3D 亲子短片</text>
+<text x="61" y="298" font-size="32" letter-spacing="2">中文分镜　/　音效设计　/　本地预览</text>
+</g>
+<g stroke="#161b28" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" transform="translate(958 187) rotate(-9)">
+<path d="M-55 75l-25 45h-26m152-45 14 45h28" fill="none"/>
+<path d="M-84 21q-60 44-94-7" fill="none"/><circle cx="-178" cy="3" r="24" fill="#fff9ea"/>
+<use href="#reel" x="-55" y="-87"/><use href="#reel" x="40" y="-87"/>
+<path d="M90-15l76-37V76L90 39Z" fill="#ff774e"/><path d="M148-39V61" fill="none"/>
+<rect x="-115" y="-51" width="227" height="144" rx="37" fill="#161b28"/>
+<rect x="-120" y="-60" width="225" height="144" rx="37" fill="#3262ee"/>
+<rect x="-96" y="-39" width="174" height="99" rx="27" fill="#fff9ea"/>
+<path d="M-49 0v10M27 0v10M-25 27Q-10 41 4 27" fill="none"/>
+<path d="M-70 21h11m94 0h11" stroke="#ff7846"/>
+</g>
+<use href="#star" transform="translate(720 99) rotate(11)"/><use href="#star" transform="translate(1135 70) scale(.7)"/>
+<path d="M1129 274l18 22m-44-10 4 23m39-57 25 9" fill="none" stroke="#151b29" stroke-width="7" stroke-linecap="round"/>
+</svg>
